@@ -3,7 +3,7 @@
 A middleware API that integrates with Genderize.io to classify names with confidence logic.
 
 ## Base URL
-`https://your-deployed-app-link.com`
+`https://gender-api-theta.vercel.app`
 
 ## Endpoint
 `GET /api/classify?name=<name>`
